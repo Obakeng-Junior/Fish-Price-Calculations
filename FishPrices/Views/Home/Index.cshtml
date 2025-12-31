@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container mt-4">
+   
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold">Welcome to FishPrices</h1>
+        <p class="lead text-muted">
+            Your comprehensive resource for South African fishermen seeking to calculate the value of their catch.
+        </p>
+        <a asp-controller="Fish" asp-action="FishTable" class="btn btn-primary btn-lg me-2">View Fish List</a>
+        <a asp-controller="Fish" asp-action="Form" class="btn btn-success btn-lg">Calculate Catch</a>
+    </div>
+
+    
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card shadow-sm p-4 mb-5">
+                <h2 class="card-title mb-3">About FishPrices</h2>
+                <p class="card-text text-justify fs-5">
+                    FishPrices is dedicated to providing a user-friendly platform that empowers fishermen to effortlessly determine the
+                    total worth of their harvested fish. Whether you're a seasoned angler or a newcomer to the trade, our tools and services
+                    are designed to streamline the process of assessing your catch, ensuring that you receive accurate and up-to-date pricing information
+                    for each species you've reeled in. Discover the convenience of FishPrices and make informed decisions about your fishing endeavors
+                    with confidence.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="row text-center">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Dynamic Price Calculator</h5>
+                    <p class="card-text">Enter your catch in kilograms and calculate the total value instantly.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Up-to-Date Pricing</h5>
+                    <p class="card-text">Stay informed with the latest market prices for all supported fish species.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Easy to Use</h5>
+                    <p class="card-text">Designed for both experienced fishermen and newcomers, simple and intuitive interface.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
